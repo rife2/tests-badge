@@ -30,18 +30,18 @@ public class TestsBadgeBuild extends WebProject {
 
         repositories = List.of(MAVEN_CENTRAL, RIFE2_RELEASES);
         scope(compile)
-            .include(dependency("com.uwyn.rife2", "rife2", version(1,10,1)));
+            .include(dependency("com.uwyn.rife2", "rife2", version(1,11,0)));
         scope(runtime)
-            .include(dependency("org.postgresql", "postgresql", version(42,7,13)))
-            .include(dependency("com.h2database", "h2", version(2,5,250)));
+            .include(dependency("org.postgresql", "postgresql", version(42,7,15)))
+            .include(dependency("com.h2database", "h2", version(2,6,260)));
         scope(test)
-            .include(dependency("org.jsoup", "jsoup", version(1,23,2)))
+            .include(dependency("org.jsoup", "jsoup", version(1,24,1)))
             .include(dependency("org.junit.jupiter", "junit-jupiter", version(6,1,3)))
             .include(dependency("org.junit.platform", "junit-platform-console-standalone", version(6,1,3)));
         scope(standalone)
-            .include(dependency("org.eclipse.jetty.ee10", "jetty-ee10", version(12,1,13)))
-            .include(dependency("org.eclipse.jetty.ee10", "jetty-ee10-servlet", version(12,1,13)))
-            .include(dependency("org.slf4j", "slf4j-simple", version(2,0,19)));
+            .include(dependency("org.eclipse.jetty.ee10", "jetty-ee10", version(12,1,16)))
+            .include(dependency("org.eclipse.jetty.ee10", "jetty-ee10-servlet", version(12,1,16)))
+            .include(dependency("org.slf4j", "slf4j-simple", version(2,0,20)));
 
         precompileOperation()
             .templateTypes(HTML, SVG, JSON);
