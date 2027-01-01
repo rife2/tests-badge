@@ -120,7 +120,7 @@ replaces the `test` command and reports the test counts once the tests have
 run. Add it to `lib/bld/bld-wrapper.properties`:
 
 ```properties
-bld.extensions=com.uwyn.rife2:bld-tests-badge:1.6.5
+bld.extensions=com.uwyn.rife2:bld-tests-badge:1.6.6
 ```
 
 Then override the `test` command in your build:
