@@ -14,7 +14,7 @@ It's up to you to integrate the web service API call into your test flow.
 
 For example these are the current test stats for the [RIFE2 web application framework](https://rife2.com):  
 
-[![RIFE2 Tests](https://rife2.com/tests-badge/badge/com.uwyn.rife2/rife2)](https://github.com/rife2/rife2/actions/workflows/gradle.yml)
+[![RIFE2 Tests](https://rife2.com/tests-badge/badge/com.uwyn.rife2/rife2)](https://github.com/rife2/rife2/actions/workflows/bld.yml)
 
 
 ## Download the dependencies
